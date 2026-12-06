@@ -37,12 +37,12 @@ function Login() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:5000/api/login",
-        {
-          email: email.trim(),
-          password: password,
-        }
-      );
+  "https://backend-git-main-viji-tech08.vercel.app/api/login",
+  {
+    email: email.trim(),
+    password: password,
+  }
+);
 
       if (response.data.success) {
         sessionStorage.setItem(
